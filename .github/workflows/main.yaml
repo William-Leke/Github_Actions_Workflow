@@ -1,0 +1,13 @@
+
+
+name: My Github Actions Workflow # name of the workflow, which will be displayed in the Actions tab of your repository
+on: [push] # defines the events that will trigger the workflow (push, pull_request, etc.)
+
+jobs: # defines the jobs that will run when the workflow is triggered
+  testing_github: # This is the name of the JOB
+    runs-on: ubuntu-latest # specifies the OS that the job will run on 
+    steps: # defines the steps that will be executed in the job
+      - name: hello 
+        run: echo "Hello, Github Actions!" 
+      - name: display repo name 
+        run: echo "The name of the repository is ${{ github.repository }}"
